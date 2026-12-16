@@ -1,0 +1,327 @@
+{
+  "healthchecks": [
+    {
+      "id": "cai/eu-central-1/dialog",
+      "name": "[EU10][Prod] CAI Dialog",
+      "url": "https://api.cai.tools.sap/build/v1/dialog",
+      "method": "POST",
+      "header": {
+        "Authorization": "Token REDACTED",
+        "Content-Type": "application/json",
+        "X-CorrelationId": "8c4fc7ab-f9e3-45c9-a56b-01af37962dc5"
+      },
+      "body": {
+        "message": {
+          "type": "text",
+          "content": "Hello in english"
+        },
+        "conversation_id": "l1-support-pingdom"
+      },
+      "shouldContain": "\"status\":200",
+      "shouldNotContain": null,
+      "fromRegion": "EU",
+      "impact": {
+        "level": "disruption",
+        "scope": "landscape",
+        "impact_message": null
+      }
+    },
+    {
+      "id": "cai/eu-central-1/documentation",
+      "name": "[EU10][Prod] CAI Documentation",
+      "url": "https://man.cai.tools.sap/",
+      "method": "GET",
+      "header": {
+        "X-CorrelationId": "d61c98d4-5e07-46b1-9f9f-d77d76c34cf0"
+      },
+      "body": {},
+      "shouldContain": null,
+      "shouldNotContain": null,
+      "fromRegion": "EU",
+      "impact": {
+        "level": "n/a",
+        "scope": "landscape",
+        "impact_message": null
+      }
+    },
+    {
+      "id": "cai/eu-central-1/platform",
+      "name": "[EU10][Prod] CAI Platform",
+      "url": "https://cai.tools.sap/",
+      "method": "GET",
+      "header": {
+        "X-CorrelationId": "21cdea6f-6022-4019-9539-f8b2a7c000e0"
+      },
+      "body": {},
+      "shouldContain": null,
+      "shouldNotContain": null,
+      "fromRegion": "EU",
+      "impact": {
+        "level": "disruption",
+        "scope": "landscape",
+        "impact_message": null
+      }
+    },
+    {
+      "id": "cai/eu-central-1/request-en",
+      "name": "[EU10][Prod] CAI Request - EN",
+      "url": "https://api.cai.tools.sap/v2/request",
+      "method": "POST",
+      "header": {
+        "Authorization": "Token REDACTED",
+        "Content-Type": "application/json",
+        "X-CorrelationId": "d1ed4db0-ea2e-4646-83a1-c816c098281a"
+      },
+      "body": {
+        "text": "Hello from pingdom - Request EN",
+        "language": "en"
+      },
+      "shouldContain": "\"status\":200",
+      "shouldNotContain": null,
+      "fromRegion": "EU",
+      "impact": {
+        "level": "disruption",
+        "scope": "landscape",
+        "impact_message": null
+      }
+    },
+    {
+      "id": "cai/eu-central-1/dm",
+      "name": "[EU10][Prod] CAI Health Check DM",
+      "url": "https://api.cai.tools.sap/dialogmanager/v1/health",
+      "method": "GET",
+      "header": {
+        "Authorization": "Token REDACTED",
+        "Content-Type": "application/json",
+        "X-CorrelationId": "38eac530-48bf-4847-b9b8-22f070320c61"
+      },
+      "body": {},
+      "shouldContain": "OK",
+      "shouldNotContain": null,
+      "fromRegion": "EU",
+      "impact": {
+        "level": "n/a",
+        "scope": "landscape",
+        "impact_message": null
+      }
+    },
+    {
+      "id": "cai/eu-central-1/bc",
+      "name": "[EU10][Prod] CAI Health Check BC",
+      "url": "https://api.cai.tools.sap/webexecute/v1/health",
+      "method": "GET",
+      "header": {
+        "Authorization": "Token REDACTED",
+        "Content-Type": "application/json",
+        "X-CorrelationId": "d0993ce5-025c-4db6-a024-2477ae814f44"
+      },
+      "body": {},
+      "shouldContain": "OK",
+      "shouldNotContain": null,
+      "fromRegion": "EU",
+      "impact": {
+        "level": "n/a",
+        "scope": "landscape",
+        "impact_message": null
+      }
+    },
+    {
+      "id": "cai/eu-central-1/lar",
+      "name": "[EU10][Prod] CAI Larmina Healthcheck",
+      "url": "https://api.cai.tools.sap/auth/v1/health",
+      "method": "GET",
+      "header": {
+        "Authorization": "Token REDACTED",
+        "Content-Type": "application/json",
+        "X-CorrelationId": "75cc63e9-7418-4f6f-8103-4771d3c2df4a"
+      },
+      "body": {},
+      "shouldContain": "OK",
+      "shouldNotContain": null,
+      "fromRegion": "EU",
+      "impact": {
+        "level": "n/a",
+        "scope": "landscape",
+        "impact_message": null
+      }
+    },
+    {
+      "id": "cai/eu-central-1/csr",
+      "name": "[EU10][Prod] CAI Health Check CSR",
+      "url": "https://api.cai.tools.sap/csr/v1/health",
+      "method": "GET",
+      "header": {
+        "Authorization": "Token REDACTED",
+        "Content-Type": "application/json",
+        "X-CorrelationId": "83be14cf-04a4-46d0-99e2-25e96e6b9bc8"
+      },
+      "body": {},
+      "shouldContain": "OK",
+      "shouldNotContain": null,
+      "fromRegion": "EU",
+      "impact": {
+        "level": "n/a",
+        "scope": "landscape",
+        "impact_message": null
+      }
+    },
+    {
+      "id": "cai/eu-central-1/con",
+      "name": "[EU10][Prod] CAI Health Check Connect",
+      "url": "https://api.cai.tools.sap/connect/health",
+      "method": "GET",
+      "header": {
+        "Authorization": "Token REDACTED",
+        "Content-Type": "application/json",
+        "X-CorrelationId": "63157716-5dd1-4305-bab4-17b65eec9cf4"
+      },
+      "body": {},
+      "shouldContain": "200",
+      "shouldNotContain": null,
+      "fromRegion": "EU",
+      "impact": {
+        "level": "disruption",
+        "scope": "landscape",
+        "impact_message": null
+      }
+    },
+    {
+      "id": "cai/eu-central-1/falcon",
+      "name": "[EU10][Prod] CAI Health Check Falcon",
+      "url": "https://api.cai.tools.sap/falcon/health",
+      "method": "GET",
+      "header": {
+        "Authorization": "Token REDACTED",
+        "Content-Type": "application/json",
+        "X-CorrelationId": "169fcfd3-d0db-4cd3-9fed-eacf86552acc"
+      },
+      "body": {},
+      "shouldContain": "OK",
+      "shouldNotContain": null,
+      "fromRegion": "EU",
+      "impact": {
+        "level": "n/a",
+        "scope": "landscape",
+        "impact_message": null
+      }
+    },
+    {
+      "id": "cai/eu-central-1/gvr",
+      "name": "[EU10][Prod] CAI Health Check Grover",
+      "url": "https://api.cai.tools.sap/gvr/health",
+      "method": "GET",
+      "header": {
+        "Authorization": "Token REDACTED",
+        "Content-Type": "application/json",
+        "X-CorrelationId": "c28db442-c9ad-48cb-b04a-66f7f37f4186"
+      },
+      "body": {},
+      "shouldContain": "OK",
+      "shouldNotContain": null,
+      "fromRegion": "EU",
+      "impact": {
+        "level": "n/a",
+        "scope": "landscape",
+        "impact_message": null
+      }
+    },
+    {
+      "id": "cai/eu-central-1/lc",
+      "name": "[EU10][Prod] CAI Health Check Lifecycle",
+      "url": "https://api.cai.tools.sap/lifecycle/v1/health",
+      "method": "GET",
+      "header": {
+        "Authorization": "Token REDACTED",
+        "Content-Type": "application/json",
+        "X-CorrelationId": "b1f456d6-4e60-45b1-9a50-8649cc61c6e7"
+      },
+      "body": {},
+      "shouldContain": "OK",
+      "shouldNotContain": null,
+      "fromRegion": "EU",
+      "impact": {
+        "level": "n/a",
+        "scope": "landscape",
+        "impact_message": null
+      }
+    },
+    {
+      "id": "cai/eu-central-1/nandi",
+      "name": "[EU10][Prod] CAI Health Check Nandi",
+      "url": "https://api.cai.tools.sap/usm/v1/health",
+      "method": "GET",
+      "header": {
+        "Authorization": "Token REDACTED",
+        "Content-Type": "application/json",
+        "X-CorrelationId": "4f8569fd-5d88-4c88-af59-2d6d8acf4806"
+      },
+      "body": {},
+      "shouldContain": "OK",
+      "shouldNotContain": null,
+      "fromRegion": "EU",
+      "impact": {
+        "level": "n/a",
+        "scope": "landscape",
+        "impact_message": null
+      }
+    },
+    {
+      "id": "cai/eu-central-1/jerry",
+      "name": "[EU10][Prod] CAI Health Check Jerry",
+      "url": "https://api.cai.tools.sap/usage-metrics/v2/health",
+      "method": "GET",
+      "header": {
+        "Authorization": "Token REDACTED",
+        "Content-Type": "application/json",
+        "X-CorrelationId": "2bbc12e7-03e5-4102-bbcc-5fdab21da0d1"
+      },
+      "body": {},
+      "shouldContain": "OK",
+      "shouldNotContain": null,
+      "fromRegion": "EU",
+      "impact": {
+        "level": "n/a",
+        "scope": "landscape",
+        "impact_message": null
+      }
+    },
+    {
+      "id": "cai/eu-central-1/train",
+      "name": "[EU10][Prod] CAI Health Check Train",
+      "url": "https://api.cai.tools.sap/train/v2/health",
+      "method": "GET",
+      "header": {
+        "Authorization": "Token REDACTED",
+        "X-CorrelationId": "b8d51fb1-b943-4af9-91c0-96466943468a"
+      },
+      "body": {},
+      "shouldContain": "OK",
+      "shouldNotContain": null,
+      "fromRegion": "EU",
+      "impact": {
+        "level": "disruption",
+        "scope": "landscape",
+        "impact_message": null
+      }
+    },
+    {
+      "id": "cai/eu-central-1/scripting-engine",
+      "name": "[EU10][Prod] CAI Health Check Scripting Engine",
+      "url": "https://api.cai.tools.sap/script/health",
+      "method": "GET",
+      "header": {
+        "Authorization": "Token REDACTED",
+        "X-CorrelationId": "607c5d14-ad80-11eb-8529-0242ac130003"
+      },
+      "body": {},
+      "shouldContain": "OK",
+      "shouldNotContain": null,
+      "fromRegion": "EU",
+      "impact": {
+        "level": "n/a",
+        "scope": "landscape",
+        "impact_message": null
+      }
+    }
+  ]
+}
